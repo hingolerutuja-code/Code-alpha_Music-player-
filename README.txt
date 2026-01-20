@@ -1,4 +1,4 @@
-Basic Calculator Project – Instructions
+Basic music player Project – Instructions
 
 1. Download to your computer.
 
